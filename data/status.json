@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-11-29T09:40+09:00",
+ "updated_at": "2026-11-29T17:07+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10892,
    "kept": 259,
-   "seconds": 22.1
+   "seconds": 23.1
   },
   "bizinfo": {
    "name": "기업마당",
@@ -20,7 +20,7 @@
    "ok": true,
    "fetched": 176,
    "kept": 85,
-   "seconds": 2.2
+   "seconds": 2.0
   },
   "jobaba": {
    "name": "경기도 잡아바",
