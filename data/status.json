@@ -1,33 +1,33 @@
 {
- "updated_at": "2026-12-07T14:47+09:00",
+ "updated_at": "2026-12-08T05:27+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
-   "fetched": 10898,
+   "fetched": 10892,
    "kept": 260,
-   "seconds": 20.8
+   "seconds": 23.0
   },
   "bizinfo": {
    "name": "기업마당",
    "ok": true,
-   "fetched": 1122,
-   "kept": 11,
-   "seconds": 9.5
+   "fetched": 1119,
+   "kept": 10,
+   "seconds": 11.0
   },
   "kstartup": {
    "name": "K-Startup",
    "ok": true,
-   "fetched": 149,
-   "kept": 67,
-   "seconds": 2.2
+   "fetched": 151,
+   "kept": 65,
+   "seconds": 2.3
   },
   "jobaba": {
    "name": "경기도 잡아바",
    "ok": true,
-   "fetched": 164,
-   "kept": 14,
-   "seconds": 0.9
+   "fetched": 162,
+   "kept": 13,
+   "seconds": 2.0
   }
  }
 }
