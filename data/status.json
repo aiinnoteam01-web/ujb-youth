@@ -1,33 +1,32 @@
 {
- "updated_at": "2026-12-24T13:36+09:00",
+ "updated_at": "2026-12-24T23:38+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10856,
    "kept": 260,
-   "seconds": 24.1
+   "seconds": 23.1
   },
   "bizinfo": {
    "name": "기업마당",
    "ok": true,
-   "fetched": 1052,
-   "kept": 15,
-   "seconds": 33.5
+   "fetched": 1069,
+   "kept": 16,
+   "seconds": 20.1
   },
   "kstartup": {
    "name": "K-Startup",
    "ok": true,
    "fetched": 113,
    "kept": 46,
-   "seconds": 6.0
+   "seconds": 4.8
   },
   "jobaba": {
    "name": "경기도 잡아바",
-   "ok": true,
-   "fetched": 144,
-   "kept": 15,
-   "seconds": 1.0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='openapi.gg.go.kr', port=443): Max retries exceeded with url: /JobFndtnSportPolocy?KEY=a7acdb0db9384269983fdc3f691deece&Type=json&pIndex=1&pSize=1000 (Caused by ConnectTimeout",
+   "kept": 15
   }
  }
 }
