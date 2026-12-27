@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T13:00+09:00",
+ "updated_at": "2026-12-27T23:16+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10852,
    "kept": 260,
-   "seconds": 21.4
+   "seconds": 18.4
   },
   "bizinfo": {
    "name": "기업마당",
