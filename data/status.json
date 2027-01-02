@@ -1,19 +1,19 @@
 {
- "updated_at": "2027-01-02T13:35+09:00",
+ "updated_at": "2027-01-02T23:16+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10865,
    "kept": 258,
-   "seconds": 22.6
+   "seconds": 23.9
   },
   "bizinfo": {
    "name": "기업마당",
    "ok": true,
    "fetched": 237,
    "kept": 10,
-   "seconds": 6.7
+   "seconds": 7.7
   },
   "kstartup": {
    "name": "K-Startup",
